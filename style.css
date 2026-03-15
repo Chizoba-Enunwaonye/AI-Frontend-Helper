@@ -1,0 +1,59 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f9f9f9;
+transition:0.3s;
+}
+
+.hero{
+padding:80px;
+background:#f1f1f1;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.card{
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+#generatedContent{
+background:white;
+padding:20px;
+border-radius:10px;
+margin-top:20px;
+}
+
+pre{
+background:#222;
+color:#00ff9c;
+padding:15px;
+border-radius:8px;
+overflow:auto;
+}
+
+/* Dark Mode */
+
+.dark-mode{
+background:#121212;
+color:white;
+}
+
+.dark-mode .hero{
+background:#1f1f1f;
+}
+
+.dark-mode .card{
+background:#2a2a2a;
+color:white;
+}
+
+.dark-mode #generatedContent{
+background:#2a2a2a;
+}
